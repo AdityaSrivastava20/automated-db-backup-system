@@ -372,11 +372,6 @@ npm run build
 
 ---
 
-## 13. Interview Quick-Reference
-
-- **Elevator Pitch:** *"I built an automated PostgreSQL backup and disaster recovery platform using Python, FastAPI, APScheduler, Boto3, and React. It creates compressed/encrypted `pg_dump` backups, hashes them with SHA-256, replicates them to S3 with retry logic, verifies archive structure with `pg_restore --list`, enforces safe retention rules, and isolates all restore tests in a separate database while measuring RPO and RTO."*
-- **Why checksums alone aren't enough:** SHA-256 verifies a file wasn't altered on disk or during transfer, while `pg_restore --list` and isolated restores prove PostgreSQL can actually read and restore the tables and rows.
-- **`pg_dump` vs PITR:** `pg_dump` gives point-in-snapshot logical backups; PITR pairs physical `pg_basebackup` snapshots with continuous WAL archiving to recover to an exact timestamp.
 
 ---
 
