@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Backups, WAL archives & Logs
+backups/daily/*
+backups/weekly/*
+backups/monthly/*
+backups/hourly/*
+backups/manual/*
+backups/wal_archive/*
+backups/base_backups/*
+backups/_s3_mirror/*
+!backups/**/.gitkeep
+logs/*
+!logs/.gitkeep
+*.dump
+*.dump.enc
+*.db
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
